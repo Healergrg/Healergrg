@@ -3,10 +3,14 @@
 Computing student at the **University of Wolverhampton** (Fishtail Mountain College, Pokhara, Nepal 🇳🇵).
 I like turning real-life problems into software, from 3D simulations to full-stack web apps and AI automation.
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 **[Nepal Driving License Practical Test Simulator](https://github.com/Healergrg/Nepal-Driving-Test)**
 A 3D Unity (C#) simulator of Nepal's practical driving trial: figure-8, L-back, slope stop, traffic lights,
 indicators, 100-mark scoring, and English / नेपाली language support.
+
+**[Release Readiness Multi-Agent System](https://github.com/Healergrg/release-readiness-ai-agent)**
+An n8n AI workflow where a supervisor coordinates specialist agents to review a software release's changes, QA results and defects,
+recommend Ready / Conditional / Not Ready, and send it to a Technical Lead for human approval.
 
 ### 🛠️ Tech I Work With
 ![Unity](https://img.shields.io/badge/Unity-000?logo=unity&logoColor=white)
